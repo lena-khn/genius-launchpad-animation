@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><path d="M-20 782Q300 774 560 788Q700 794 745 808Q770 830 720 836H-20Z" fill="#5fd25d"/>
+<path d="M-20 782Q300 774 560 788Q700 794 745 808" fill="none" stroke="#86e874" stroke-width="8" stroke-linecap="round"/>
+<path d="M-20 836H720Q760 840 772 866Q782 884 790 892H-20Z" fill="#c4834a"/>
+<path d="M-20 876H700Q760 876 784 892H-20Z" fill="#a3653a"/>
+<path d="M0 892H1920" stroke="#ffffff" stroke-width="5" opacity="0.85"/>
+<g fill="none" stroke="#2f9a3c" stroke-width="5" stroke-linecap="round"><path d="M190 820l8 -26 8 22 8 -24 8 26"/><path d="M420 822l8 -24 8 20 8 -22 8 24"/></g>
+<g transform="translate(390 794)"><path d="M0 0V-22" stroke="#2f9a3c" stroke-width="4"/><g transform="translate(0 -26)"><circle r="6" cx="-7" fill="#ff6f8f"/><circle r="6" cx="7" fill="#ff6f8f"/><circle r="6" cy="-7" fill="#ff6f8f"/><circle r="6" cy="7" fill="#ff6f8f"/><circle r="5" fill="#ffd23f"/></g></g></svg>

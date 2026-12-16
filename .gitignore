@@ -1,0 +1,22 @@
+# rendered frame sequences and scratch output (re-create with the render/export scripts)
+launchpad/frames*/
+launchpad/test/
+launchpad/stage.html
+launchpad/tmp_*
+launchpad/compare.svg
+launchpad/zoom.svg
+renders/
+node_modules/
+
+# large transparent layer videos (re-render with export-scene3.js / export-scene3b.js)
+*.mov
+
+# original downloads and reference material: kept out of the repo
+ref-video/
+mtn1/
+mtn2/
+ufo/
+bg-ship/*
+!bg-ship/ship-clean.svg
+bg-trees/*
+!bg-trees/trees.svg
